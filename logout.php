@@ -1,4 +1,5 @@
 <?php
+require_once 'config/database.php';
 session_start();
 $_SESSION = [];
 session_destroy();
