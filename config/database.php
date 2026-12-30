@@ -1,7 +1,7 @@
 <?php
 // Konfigurasi Database MySQL
 // Di EC2 nanti, ubah DB_HOST ke Private IP instance Database Server (misal: 172.31.xx.xx)
-$db_host = getenv('DB_HOST') ?: '172.31.33.101';
+$db_host = getenv('DB_HOST') ?: '';
 $db_port = getenv('DB_PORT') ?: '3306';
 $db_name = getenv('DB_NAME') ?: 'db_dahlia';
 $db_user = getenv('DB_USER') ?: 'admin_dahlia';
